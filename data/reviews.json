@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "author": "Greg S",
+    "rating": 5,
+    "text": "Great place! Friendly staff, cozy atmosphere, very warm service, and honestly, the prices are kind to your wallet if you are willing to treat yourself with something healthy. The cakes taste handmade and the coffee... really hits the spot. The people running it are kind, polite, and have that easy smile that makes you feel welcome. Honestly, I didn't expect it to be that pleasant. Highly recommended.",
+    "date": "2026-11",
+    "lang": "en"
+  },
+  {
+    "author": "Julita",
+    "rating": 5,
+    "text": "I had a wonderful experience at Fit Cake! The breakfast was absolutely delicious, and the cake was simply out of this world! The service was outstanding – the staff were incredibly friendly and welcoming. The cafe itself is cosy, warm and full of charm, creating such a lovely atmosphere. I highly recommend this place and will definitely be coming back! ❤️",
+    "date": "2026-11",
+    "lang": "en"
+  },
+  {
+    "author": "Agnieszka Kozlowska",
+    "rating": 5,
+    "text": "Had a fantastic breakfast here on Friday! I ordered the fried eggs with cream cheese and smoked salmon on keto bread, and it was delicious. The eggs were fried to perfection, the salmon tasted super fresh, and it’s always great to find a café that actually offers a really good keto bread option. Great food and a lovely way to start the weekend—I’ll definitely be back!",
+    "date": "2026-11",
+    "lang": "en"
+  },
+  {
+    "author": "Marta Wozniak",
+    "rating": 5,
+    "text": "I visited Fit Cake yesterday and absolutely loved it! The cake were delicious, the coffee was excellent quality, and the smoothies tasted so fresh. The place has such a lovely, cosy atmosphere, with beautiful decor that makes you feel welcome from the moment you walk in. The staff were incredibly friendly and welcoming too. Everything was just perfect! Definitely a lovely spot to enjoy a little treat. Highly recommend! ❤️",
+    "date": "2026-11",
+    "lang": "en"
+  },
+  {
+    "author": "DZ. profesional",
+    "rating": 5,
+    "text": "I highly recommend Fit Cake! A great place for anyone who loves healthy food without compromising on taste. Everything is fresh, delicious and beautifully prepared. The atmosphere is lovely, and the service is friendly and welcoming. It’s the perfect spot for a healthy treat or a guilt-free dessert. I will definitely be coming back! 😊",
+    "date": "2026-11",
+    "lang": "en"
+  }
+]
