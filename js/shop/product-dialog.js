@@ -47,11 +47,12 @@ export function initProductDialog(dlg) {
     el('tags').innerHTML = product.diets.map((d) => `<li>${esc(label(DIETS, d))}</li>`).join('');
     const allergens = product.allergens.length ? product.allergens.map(allergenName).join(', ') : t.noAllergens;
     el('facts').innerHTML = `${product.kcal != null ? `<span><strong>${product.kcal}</strong> ${t.kcal}</span>` : ''}<span><strong>${t.contains}:</strong> ${esc(allergens)}</span>`;
-    el('ing').textContent = product.ingredients ? `${t.ingredients}: ${product.ingredients}` : '';
+    // Sieć Fit Cake nie publikuje składów online (uwaga klienta 04.12) – makro i alergeny zostają.
+    el('ing').textContent = t.ingredientsNote;
     const m = product.macros;
     el('macros').innerHTML = m ? [['protein', m.protein], ['carbs', m.carbs], ['fat', m.fat]]
       .map(([k, v]) => `<li><strong>${LANG === 'pl' ? String(v).replace('.', ',') : v} g</strong>${t[k]}</li>`).join('') : '';
-    el('more').hidden = !product.ingredients && !m;
+    el('more').hidden = !m;
     const options = el('options');
     options.innerHTML = product.variants.map((v, i) => `<label class="option">
         <input type="radio" name="variant" value="${esc(v.id)}"${i === 0 ? ' checked' : ''} required>

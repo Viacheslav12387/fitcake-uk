@@ -99,7 +99,7 @@ export function loadCatalog() {
         variants,
         fromPence: variants.length ? Math.min(...variants.map((v) => v.pence)) : null,
         sample: variants.some((v) => v.sample),
-        searchText: [p.name_en, p.name_pl, p.desc_en, p.desc_pl, p.ingredients_en, p.ingredients_pl].join(' '),
+        searchText: [p.name_en, p.name_pl, p.desc_en, p.desc_pl].join(' '),
       };
     })
     .sort((a, b) => a.order - b.order));

@@ -12,6 +12,7 @@ const STRINGS = {
     count: (n) => `${n} ${n === 1 ? 'product' : 'products'}`,
     contains: 'Contains', noAllergens: 'None of the 14 major allergens', kcal: 'kcal / portion',
     protein: 'protein', carbs: 'carbs', fat: 'fat', ingredients: 'Ingredients',
+    ingredientsNote: 'Full ingredient lists are available in our café.',
     from: 'from', sample: 'sample', add: 'Add', details: 'Details', askInStore: 'Ask in store',
     addToOrder: 'Add to order', maxQty: (n) => `Maximum ${n} per order`,
     decrease: 'Decrease quantity', increase: 'Increase quantity', remove: 'Remove',
@@ -50,6 +51,7 @@ const STRINGS = {
     },
     contains: 'Zawiera', noAllergens: 'Bez 14 głównych alergenów', kcal: 'kcal / porcja',
     protein: 'białko', carbs: 'węglowodany', fat: 'tłuszcz', ingredients: 'Skład',
+    ingredientsNote: 'Pełne składy znajdziesz w naszej kawiarni.',
     from: 'od', sample: 'przykład', add: 'Dodaj', details: 'Szczegóły', askInStore: 'Zapytaj w lokalu',
     addToOrder: 'Dodaj do zamówienia', maxQty: (n) => `Maksymalnie ${n} sztuk w zamówieniu`,
     decrease: 'Zmniejsz ilość', increase: 'Zwiększ ilość', remove: 'Usuń',
@@ -83,7 +85,7 @@ export const DIETS = {
   keto: { en: 'Keto', pl: 'Keto' },
   'gluten-free': { en: 'Gluten-free', pl: 'Bez glutenu' },
   'lactose-free': { en: 'Lactose-free', pl: 'Bez laktozy' },
-  'no-added-sugar': { en: 'No added sugar', pl: 'Bez dodatku cukru' },
+  'no-added-sugar': { en: 'No refined sugar', pl: 'Bez cukru rafinowanego' },
 };
 export const CATEGORIES = {
   Cakes: { en: 'Cakes', pl: 'Ciasta' },

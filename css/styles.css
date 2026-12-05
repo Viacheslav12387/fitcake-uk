@@ -642,6 +642,21 @@ main:focus { outline: none; }
 .mobile-lang .is-current { background-color: var(--c-navy); color: var(--c-white); }
 .mobile-lang a { border: 2px solid var(--c-navy); }
 
+
+/* Założyciele (strona franczyzy) i opinie Google (strona główna) */
+.founders-photo { max-width: 960px; margin: 0 auto 32px; overflow: hidden; border-radius: 24px; background-color: var(--c-cream); }
+.founders-photo img { display: block; width: 100%; height: auto; }
+.founders { max-width: 960px; margin-inline: auto; }
+@media (min-width: 640px) { .features.founders { grid-template-columns: 1fr 1fr; } }
+.reviews { display: grid; gap: 20px; margin-bottom: 32px; }
+.review { min-width: 0; padding: 26px; border: 1px solid var(--c-line); border-radius: var(--radius); background-color: var(--c-white); overflow-wrap: anywhere; }
+.review-stars { margin-bottom: 8px; color: #e8a400; font-size: 20px; letter-spacing: 2px; }
+.review-text { margin: 0 0 12px; }
+.review-meta { font-size: 14px; color: var(--c-muted); }
+.reviews-actions { justify-content: center; }
+@media (min-width: 768px) { .reviews { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1040px) { .reviews { grid-template-columns: repeat(3, 1fr); } }
+
 /* 17. Utilities ------------------------------------------------ */
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .mt-12 { margin-top: 12px; } .mt-14 { margin-top: 14px; } .mt-24 { margin-top: 24px; } .mt-28 { margin-top: 28px; }

@@ -42,5 +42,8 @@ if (staticForms.length) import('./ui/forms.js').then((m) => m.initForms(staticFo
 const demoThanks = $('[data-demo-thanks]');
 if (demoThanks) import('./ui/forms.js').then((m) => m.initDemoThanks(demoThanks));
 
+const reviews = $('[data-reviews]');
+if (reviews) import('./ui/reviews.js').then((m) => m.initReviews(reviews));
+
 const gallery = $('[data-gallery]');
 if (gallery) import('./ui/lightbox.js').then((m) => m.initLightbox(gallery, $('[data-lightbox-dialog]')));
