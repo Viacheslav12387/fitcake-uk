@@ -66,7 +66,9 @@ export function initCheckout(dlg) {
 
   async function send() {
     const body = new URLSearchParams(new FormData(form)).toString();
-    const res = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body });
+    // shop.json → "form_endpoint": własny adres odbioru zamówień (np. Formspree, skrypt PHP). Puste = Netlify Forms.
+    const url = shop.form_endpoint || '/';
+    const res = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded', Accept: 'application/json' }, body });
     if (!res.ok) throw new Error(`form ${res.status}`);
   }
 

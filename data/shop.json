@@ -1,6 +1,7 @@
 {
-  "_info": "Ustawienia zamówień online. mode: off | demo | order | stripe. Ceny produktów: products.json → \"prices\": {\"slice\": 450} (w pensach). Opis w docs/INSTRUKCJA-PL.md.",
+  "_info": "Ustawienia zamówień online. mode: off | demo | order | stripe. form_endpoint: adres odbioru formularzy poza Netlify (puste = Netlify Forms). Ceny: products.json → \"prices\": {\"slice\": 450} (w pensach). Opis: HANDOVER.md i docs/INSTRUKCJA-PL.md.",
   "mode": "demo",
+  "form_endpoint": "",
   "max_qty": 10,
   "min_notice_days": 1,
   "variants": [

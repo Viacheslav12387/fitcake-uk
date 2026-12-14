@@ -1,8 +1,9 @@
 # Fit Cake London – instrukcja obsługi strony (PL)
 
 ## Wgrywanie strony
-**Teraz (Netlify Drop):** app.netlify.com → projekt → **Deploys** → przeciągnij cały folder → poczekaj na **Published** → odśwież stronę (Cmd + Shift + R).
-**Docelowo (GitHub):** każda zmiana wysłana na GitHub wgrywa się sama. Wtedy działają też płatności online.
+Strona to zwykłe pliki (HTML, CSS, JS, zdjęcia) – bez bazy danych i bez CMS. Działa na każdym hostingu z HTTPS.
+Pełna instrukcja dla informatyka (serwer, formularze, start): **HANDOVER.md** (po angielsku).
+Przejście z wersji testowej na produkcyjną: `npm run go-live -- --mode=order --endpoint=ADRES_FORMULARZY`.
 
 ## Zamówienia online (`data/shop.json`)
 - `"mode": "demo"` – pokaz dla klienta (ceny przykładowe, nic nie jest wysyłane).
@@ -17,8 +18,9 @@ Przy każdym cieście: `"prices": { "slice": 450, "whole-8": 3200 }` – **w pen
 Wielkość bez ceny nie pojawi się w oknie produktu.
 
 ### Powiadomienia o zamówieniach (tryb „order”)
-Netlify → **Forms** → włącz wykrywanie formularzy → wgraj stronę jeszcze raz → formularz `online-order`
-→ **Form notifications → Email** → e-mail lokalu. W mailu: numer zamówienia (FC-…), lista, suma, dzień i godzina odbioru, dane klienta.
+Zamówienia i formularze trafiają na adres z `data/shop.json` → `"form_endpoint"` (np. Formspree albo skrypt na serwerze),
+który wysyła je e-mailem na **london-mitcham@fitcakenosugarnoproblem.com**. Na Netlify pole zostaje puste – działa Netlify Forms.
+W mailu: numer zamówienia (FC-…), lista, suma, dzień i godzina odbioru, dane klienta. Szczegóły: HANDOVER.md, punkt 3.
 
 ### Płatności online (tryb „stripe”) – kroki
 1. Firma (Fit Cake London Ltd) zakłada konto na stripe.com i podaje dane firmy i konto bankowe.
@@ -40,10 +42,8 @@ Arkusz → Plik → Udostępnij → Opublikuj w internecie → CSV → link wkle
 umami.is → Add website → skopiuj Website ID → `js/core/config.js` → `UMAMI_WEBSITE_ID`.
 
 ## Przed startem (checklista)
-- [ ] Regulamin: numer spółki, siedziba, minimalny czas zamówienia, termin anulowania (miejsca „[to be confirmed]”) – sprawdza prawnik/księgowy klienta.
-- [ ] Ceny w `products.json`, `mode` ustawione na `order` albo `stripe`.
-- [ ] Logo od centrali, dane centrali UK w stopce.
-- [ ] Usunąć `<meta name="robots" content="noindex, nofollow">` ze wszystkich stron i poprawić `robots.txt`.
-- [ ] Domena fitcake.uk w Netlify (rekord A `75.2.60.5`, CNAME `www`).
-- [ ] Testowe zamówienie z telefonu → e-mail doszedł.
-- [ ] Lighthouse 90+, Google Search Console + sitemap.
+- [ ] Lista ciast i ceny w `data/products.json`; alergeny i wartości odżywcze sprawdzone przez kawiarnię.
+- [ ] Regulamin i polityka prywatności zatwierdzone przez Fit Cake London Ltd; adres siedziby w regulaminie.
+- [ ] Formularze podłączone (`form_endpoint`) – testowe zamówienie z telefonu doszło e-mailem.
+- [ ] `npm run go-live -- --mode=order --endpoint=…` (z `--final-legal` po zatwierdzeniu regulaminu).
+- [ ] Domena fitcake.uk + HTTPS, Google Search Console + sitemap, adres strony i telefon w wizytówce Google.

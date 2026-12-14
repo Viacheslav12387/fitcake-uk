@@ -7,7 +7,8 @@ Built by [webdesignstudio.digital](https://webdesignstudio.digital).
   No framework, no build step, no runtime dependencies.
 - **Languages:** English (`/en/`) and Polish (`/pl/`) with `hreflang` alternates.
 - **Online ordering:** product dialog (size, quantity, live price) → cart → checkout (collection day/time, details, consents).
-- **Quality gates:** unit tests (`node:test`), HTML validation (`html-validate`), CI on every push, Lighthouse 90+ / accessibility 100.
+- **Quality gates:** unit tests (`node:test`), HTML validation (`html-validate`), CI on every push.
+- **Handover / hosting on any server:** see [HANDOVER.md](HANDOVER.md).
 
 ## Project structure
 
@@ -24,9 +25,11 @@ Built by [webdesignstudio.digital](https://webdesignstudio.digital).
 │   │   ├── products-view.js product grid, diet filters, category, search
 │   │   ├── product-dialog.js product dialog: size, quantity, “Add to order £…”
 │   │   ├── cart-ui.js       header badge, mobile action bar, cart drawer
-│   │   └── checkout.js      checkout: demo / order (Netlify Forms) / stripe (serverless function)
+│   │   └── checkout.js      checkout: demo / order (form endpoint or Netlify Forms) / stripe
 │   └── places/locations.js  cafés from data/locations.json, city search
-├── data/                    products.json, locations.json, shop.json – content without touching code
+│   (ui/forms.js – form submission to a configurable endpoint; ui/reviews.js – Google reviews from data/reviews.json)
+├── data/                    products.json, locations.json, shop.json, reviews.json – content without touching code
+├── scripts/go-live.mjs      switches the test version to production (robots, noindex, shop mode, form endpoint, version)
 ├── netlify/functions/       checkout.mjs (Stripe Checkout Session) + order-pricing.mjs (server-side pricing)
 ├── tests/                   node:test unit tests
 ├── images/, fonts/          WebP photos, SVG icon sprite, self-hosted fonts (SIL OFL)
@@ -53,7 +56,7 @@ Built by [webdesignstudio.digital](https://webdesignstudio.digital).
 |----------|------------------------------------------------------------------------------|
 | `off`    | no ordering, “coming soon” message                                           |
 | `demo`   | full flow with sample prices, nothing is sent (for presentations)            |
-| `order`  | order is sent via Netlify Forms (`online-order`), payment at collection      |
+| `order`  | order is sent to `form_endpoint` (or Netlify Forms if empty), payment at collection |
 | `stripe` | order + online payment via Stripe Checkout (needs Git/CLI deploy + env vars) |
 
 Prices live in `data/products.json` as integer pence per size: `"prices": { "slice": 450, "whole-8": 3200 }`.
@@ -73,9 +76,10 @@ npm start          # local server on http://localhost:8080/en/
 - **Netlify (Git):** connect the repository; `netlify.toml` publishes the root and deploys `netlify/functions`.
   Environment variables for online payments: `STRIPE_SECRET_KEY`, `SITE_URL`.
 - **Netlify Drop:** drag the folder – the static site and Netlify Forms work; serverless payments do not.
+- **Any other static host:** run `npm run go-live -- --mode=order --endpoint=…` and follow [HANDOVER.md](HANDOVER.md).
 
 ## Legal (UK)
 
 Terms of sale, privacy policy (UK GDPR) and pre-contract information at checkout (seller, prices incl. VAT, collection,
-allergens, perishable goods and the Consumer Contracts Regulations 2013). Placeholders marked *[to be confirmed]* must be
-completed and reviewed by the client before going live.
+allergens, perishable goods and the Consumer Contracts Regulations 2013). The legal texts are drafts and must be
+approved by Fit Cake London Ltd before going live (open items: HANDOVER.md, section 6).
