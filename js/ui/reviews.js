@@ -8,7 +8,7 @@ import { DATA } from '../core/config.js';
 
 const TXT = {
   en: { label: 'Google review', original: '', basedOn: (n) => `Based on <strong>${n} reviews</strong>`, rated: 'Rated', more: 'Read more', less: 'Show less', asOf: 'as of' },
-  pl: { label: 'Opinia z Google', original: ' · oryginał po angielsku', basedOn: (n) => `Na podstawie <strong>${n} opinii</strong>`, rated: 'Ocena', more: 'Czytaj dalej', less: 'Zwiń', asOf: 'stan na' },
+  pl: { label: 'Opinia z Google', original: ' · po angielsku', basedOn: (n) => `Na podstawie <strong>${n} opinii</strong>`, rated: 'Ocena', more: 'Czytaj dalej', less: 'Zwiń', asOf: 'stan na' },
 }[LANG];
 const AVATAR_COLORS = ['#1e6fb8', '#0f8a7e', '#c2560e', '#7a4cc2', '#b8325a', '#3c7a2a'];
 
