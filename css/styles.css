@@ -298,6 +298,11 @@ address { font-style: normal; }
 .card:hover, .card:focus-within { box-shadow: var(--shadow); transform: translateY(-3px); }
 .card-img { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background-color: var(--c-cream); }
 .card-img img { width: 100%; height: 100%; object-fit: cover; object-position: var(--focus, 50% 50%); transition: transform 600ms cubic-bezier(.2, .7, .2, 1); }
+/* Brak zdjęcia: spokojny placeholder w kolorach marki (do czasu zdjęć od klienta). */
+.card-img--soon { display: grid; place-items: center; background: linear-gradient(135deg, var(--c-cream), #dcecf8); }
+.card-img--soon > span, .product-photo.card-img--soon::after { font-family: var(--f-script); font-size: 1.35rem; color: var(--c-accent-dark); opacity: .8; }
+.product-photo.card-img--soon { display: grid; place-items: center; aspect-ratio: 16 / 5; }
+.product-photo.card-img--soon::after { content: attr(data-soon); }
 .card:hover .card-img img { transform: scale(1.05); }
 .card-body { display: flex; flex-direction: column; flex-grow: 1; gap: 8px; padding: 20px; }
 .card-cat { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--c-accent-dark); }

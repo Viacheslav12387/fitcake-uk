@@ -12,7 +12,7 @@ const STRINGS = {
     count: (n) => `${n} ${n === 1 ? 'product' : 'products'}`,
     contains: 'Contains', noAllergens: 'None of the 14 major allergens', kcal: 'kcal / portion',
     protein: 'protein', carbs: 'carbs', fat: 'fat', ingredients: 'Ingredients',
-    ingredientsNote: 'Full ingredient lists are available in our café.',
+    ingredientsNote: 'Full ingredient lists are available in our café.', photoSoon: 'Photo coming soon',
     from: 'from', sample: 'sample', add: 'Add', details: 'Details', askInStore: 'Ask in store',
     addToOrder: 'Add to order', maxQty: (n) => `Maximum ${n} per order`,
     decrease: 'Decrease quantity', increase: 'Increase quantity', remove: 'Remove',
@@ -52,7 +52,7 @@ const STRINGS = {
     },
     contains: 'Zawiera', noAllergens: 'Bez 14 głównych alergenów', kcal: 'kcal / porcja',
     protein: 'białko', carbs: 'węglowodany', fat: 'tłuszcz', ingredients: 'Skład',
-    ingredientsNote: 'Pełne składy znajdziesz w naszej kawiarni.',
+    ingredientsNote: 'Pełne składy znajdziesz w naszej kawiarni.', photoSoon: 'Zdjęcie wkrótce',
     from: 'od', sample: 'przykład', add: 'Dodaj', details: 'Szczegóły', askInStore: 'Zapytaj w lokalu',
     addToOrder: 'Dodaj do zamówienia', maxQty: (n) => `Maksymalnie ${n} sztuk w zamówieniu`,
     decrease: 'Zmniejsz ilość', increase: 'Zwiększ ilość', remove: 'Usuń',
@@ -91,9 +91,8 @@ export const DIETS = {
 };
 export const CATEGORIES = {
   Cakes: { en: 'Cakes', pl: 'Ciasta' },
-  Cheesecakes: { en: 'Cheesecakes', pl: 'Serniki' },
-  'Tarts & Pies': { en: 'Tarts & Pies', pl: 'Tarty i placki' },
-  Brownies: { en: 'Brownies', pl: 'Brownie' },
+  Vegan: { en: 'Vegan cakes', pl: 'Ciasta wegańskie' },
+  Traybakes: { en: 'Traybakes', pl: 'Ciasta kwadratowe' },
 };
 export const ALLERGENS_PL = {
   Gluten: 'Gluten', Crustaceans: 'Skorupiaki', Eggs: 'Jaja', Fish: 'Ryby', Peanuts: 'Orzeszki ziemne', Soya: 'Soja',

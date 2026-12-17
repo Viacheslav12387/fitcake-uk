@@ -37,6 +37,8 @@ export function initProductDialog(dlg) {
     const img = product.image ? photoAttrs(product, '(min-width: 640px) 560px, 100vw') : null;
     const photo = el('img');
     photo.hidden = !img;
+    photo.parentElement.classList.toggle('card-img--soon', !img);
+    photo.parentElement.dataset.soon = img ? '' : t.photoSoon;
     if (img) { photo.src = img.src; photo.srcset = img.srcset; photo.sizes = img.sizes; photo.alt = product.name; }
     el('cat').textContent = label(CATEGORIES, product.category);
     el('name').textContent = product.name;
