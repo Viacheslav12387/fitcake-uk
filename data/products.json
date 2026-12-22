@@ -22,12 +22,15 @@
       "Nuts",
       "Soya"
     ],
-    "image": "",
-    "image_sizes": [],
+    "image": "nutella-praline-keto",
+    "image_sizes": [
+      480,
+      960
+    ],
     "ingredients_en": "Cream, eggs, mascarpone, sweetener: erythritol, almond drink, coconut milk, hazelnuts, cocoa, hazelnut paste, almond flour, coconut flour, psyllium husk, dark chocolate (soya lecithin), coconut oil, carob, salt",
     "ingredients_pl": "Śmietanka, jaja, mascarpone, erytrytol, napój migdałowy, mleczko kokosowe, orzechy laskowe, kakao, pasta z orzechów laskowych, mąka migdałowa, mąka kokosowa, babka jajowata, gorzka czekolada (lecytyna sojowa), olej kokosowy, karob, sól",
     "prices": {},
-    "source": "fitcake.pl network data (17.12.2026) - to be confirmed by Fit Cake London"
+    "source": "Photos: Fit Cake London (Google Drive, 22.12.2026). Nutrition/allergens: fitcake.pl network data, confirmed by Paweł 22.12.2026"
   },
   {
     "id": "P002",
@@ -52,12 +55,15 @@
       "Nuts",
       "Soya"
     ],
-    "image": "",
-    "image_sizes": [],
+    "image": "cream-fruit-cake-keto",
+    "image_sizes": [
+      480,
+      960
+    ],
     "ingredients_en": "Cream 30%, mascarpone, eggs, low-GI fruit, psyllium husk, almond flour, almond drink, coconut flour, rapeseed oil, soya drink, coconut oil, salt, sweetener: erythritol, agar",
     "ingredients_pl": "Śmietanka 30%, mascarpone, jaja, owoce o niskim IG, babka jajowata, mąka migdałowa, napój migdałowy, mąka kokosowa, olej rzepakowy, napój sojowy, olej kokosowy, sól, erytrytol, agar",
     "prices": {},
-    "source": "fitcake.pl network data (17.12.2026) - to be confirmed by Fit Cake London"
+    "source": "Photos: Fit Cake London (Google Drive, 22.12.2026). Nutrition/allergens: fitcake.pl network data, confirmed by Paweł 22.12.2026"
   },
   {
     "id": "P003",
@@ -81,12 +87,15 @@
       "Eggs",
       "Nuts"
     ],
-    "image": "",
-    "image_sizes": [],
+    "image": "bounty-cake-keto",
+    "image_sizes": [
+      480,
+      960
+    ],
     "ingredients_en": "Coconut milk, eggs, sweetener: erythritol, coconut drink, desiccated coconut, cocoa, almond flour, psyllium husk, coconut flour, baking powder, carob, salt",
     "ingredients_pl": "Mleczko kokosowe, jaja, erytrytol, napój kokosowy, wiórki kokosowe, kakao, mąka migdałowa, babka jajowata, mąka kokosowa, proszek do pieczenia, karob, sól",
     "prices": {},
-    "source": "fitcake.pl network data (17.12.2026) - to be confirmed by Fit Cake London"
+    "source": "Photos: Fit Cake London (Google Drive, 22.12.2026). Nutrition/allergens: fitcake.pl network data, confirmed by Paweł 22.12.2026"
   },
   {
     "id": "P004",
@@ -110,12 +119,15 @@
       "Eggs",
       "Nuts"
     ],
-    "image": "",
-    "image_sizes": [],
+    "image": "oreo-cake-keto",
+    "image_sizes": [
+      480,
+      960
+    ],
     "ingredients_en": "Cream, eggs, mascarpone, sweetener: erythritol, coconut milk, cocoa, coconut flour, almond flour, psyllium husk, black cocoa, coconut oil, water, salt, baking powder, xanthan gum",
     "ingredients_pl": "Śmietanka, jaja, mascarpone, erytrytol, mleczko kokosowe, kakao, mąka kokosowa, mąka migdałowa, babka jajowata, czarne kakao, olej kokosowy, woda, sól, proszek do pieczenia, guma ksantanowa",
     "prices": {},
-    "source": "fitcake.pl network data (17.12.2026) - to be confirmed by Fit Cake London"
+    "source": "Photos: Fit Cake London (Google Drive, 22.12.2026). Nutrition/allergens: fitcake.pl network data, confirmed by Paweł 22.12.2026"
   },
   {
     "id": "P005",
@@ -138,12 +150,15 @@
       "Eggs",
       "Soya"
     ],
-    "image": "",
-    "image_sizes": [],
+    "image": "raspberry-cloud",
+    "image_sizes": [
+      480,
+      960
+    ],
     "ingredients_en": "Eggs, buckwheat flour, raspberries, coconut milk, gelatine, soya milk, erythritol",
     "ingredients_pl": "Jaja, mąka gryczana, maliny, mleczko kokosowe, żelatyna, mleko sojowe, erytrytol",
     "prices": {},
-    "source": "fitcake.pl network data (17.12.2026) - to be confirmed by Fit Cake London"
+    "source": "Photos: Fit Cake London (Google Drive, 22.12.2026). Nutrition/allergens: fitcake.pl network data, confirmed by Paweł 22.12.2026"
   },
   {
     "id": "P006",
@@ -166,15 +181,15 @@
     "allergens": [
       "Nuts"
     ],
-    "image": "raspberry-pistachio-temptation",
+    "image": "pistachio-raspberry-temptation",
     "image_sizes": [
       480,
-      682
+      960
     ],
     "ingredients_en": "Coconut milk, raspberries, water, rapeseed oil, sweetener: erythritol, pistachio paste, potato starch, egg replacer, bamboo fibre, gluten-free oat flour, psyllium husk, lemon juice, cider vinegar, baking powder, konjac flour, agar, salt, flavouring",
     "ingredients_pl": "Mleczko kokosowe, maliny, woda, olej rzepakowy, erytrytol, pasta pistacjowa, mąka ziemniaczana, zastępnik jajka, błonnik bambusowy, bezglutenowa mąka owsiana, babka jajowata, sok z cytryny, ocet jabłkowy, proszek do pieczenia, mąka konjac, agar, sól, aromat",
     "prices": {},
-    "source": "fitcake.pl network data (17.12.2026) - to be confirmed by Fit Cake London"
+    "source": "Photos: Fit Cake London (Google Drive, 22.12.2026). Nutrition/allergens: fitcake.pl network data, confirmed by Paweł 22.12.2026"
   },
   {
     "id": "P007",
@@ -197,12 +212,15 @@
       "Milk",
       "Eggs"
     ],
-    "image": "",
-    "image_sizes": [],
+    "image": "basque-cheesecake",
+    "image_sizes": [
+      480,
+      960
+    ],
     "ingredients_en": "Cream 30%, mascarpone, eggs, vanilla, salt, cream cheese, sweetener: erythritol",
     "ingredients_pl": "Śmietanka 30%, mascarpone, jaja, wanilia, sól, serek śmietankowy, erytrytol",
     "prices": {},
-    "source": "fitcake.pl network data (17.12.2026) - to be confirmed by Fit Cake London"
+    "source": "Photos: Fit Cake London (Google Drive, 22.12.2026). Nutrition/allergens: fitcake.pl network data, confirmed by Paweł 22.12.2026"
   },
   {
     "id": "P008",
@@ -224,7 +242,7 @@
     "allergens": [
       "Eggs"
     ],
-    "image": "tiramisu",
+    "image": "tiramisu-round",
     "image_sizes": [
       480,
       960
@@ -232,7 +250,7 @@
     "ingredients_en": "Eggs, coconut milk, buckwheat flour, espresso, cocoa, erythritol",
     "ingredients_pl": "Jaja, mleczko kokosowe, mąka gryczana, espresso, kakao, erytrytol",
     "prices": {},
-    "source": "fitcake.pl network data (17.12.2026) - to be confirmed by Fit Cake London"
+    "source": "Photos: Fit Cake London (Google Drive, 22.12.2026). Nutrition/allergens: fitcake.pl network data, confirmed by Paweł 22.12.2026"
   },
   {
     "id": "P009",
@@ -258,12 +276,15 @@
       "Nuts",
       "Soya"
     ],
-    "image": "",
-    "image_sizes": [],
+    "image": "reeses-cheesecake",
+    "image_sizes": [
+      480,
+      960
+    ],
     "ingredients_en": "Eggs, low-fat quark, peanut butter, cream 30%, mascarpone, peanuts, dark chocolate (cocoa mass, maltitol, cocoa butter, soya lecithin, vanilla), almond milk, salt, erythritol",
     "ingredients_pl": "Jaja, twaróg chudy, masło orzechowe, śmietanka 30%, mascarpone, orzechy arachidowe, gorzka czekolada (miazga kakaowa, maltitol, tłuszcz kakaowy, lecytyna sojowa, wanilia), mleko migdałowe, sól, erytrytol",
     "prices": {},
-    "source": "fitcake.pl network data (17.12.2026) - to be confirmed by Fit Cake London"
+    "source": "Photos: Fit Cake London (Google Drive, 22.12.2026). Nutrition/allergens: fitcake.pl network data, confirmed by Paweł 22.12.2026"
   },
   {
     "id": "P010",
@@ -288,12 +309,15 @@
       "Peanuts",
       "Nuts"
     ],
-    "image": "",
-    "image_sizes": [],
+    "image": "forest-moss",
+    "image_sizes": [
+      480,
+      960
+    ],
     "ingredients_en": "Cream 30%, mascarpone, eggs, forest fruit (blackcurrants, strawberries, redcurrants, cherries, blueberries, raspberries), spinach, peanuts, almond flour, coconut flour, psyllium husk, gelatine, salt, sweetener: erythritol",
     "ingredients_pl": "Śmietanka 30%, mascarpone, jajka, owoce leśne (czarne porzeczki, truskawki, czerwone porzeczki, wiśnie, borówki, maliny), szpinak, orzechy arachidowe, mąka migdałowa, mąka kokosowa, babka jajowata, żelatyna, sól, erytrytol",
     "prices": {},
-    "source": "fitcake.pl network data (17.12.2026) - to be confirmed by Fit Cake London"
+    "source": "Photos: Fit Cake London (Google Drive, 22.12.2026). Nutrition/allergens: fitcake.pl network data, confirmed by Paweł 22.12.2026"
   },
   {
     "id": "P011",
@@ -317,12 +341,15 @@
       "Eggs",
       "Nuts"
     ],
-    "image": "",
-    "image_sizes": [],
+    "image": "keto-bueno-white",
+    "image_sizes": [
+      480,
+      960
+    ],
     "ingredients_en": "Eggs, coconut milk, almond milk, almond flour, coconut flour, psyllium husk, hazelnuts, gluten-free custard, coconut oil, erythritol, agar",
     "ingredients_pl": "Jaja, mleczko kokosowe, mleko migdałowe, mąka migdałowa, mąka kokosowa, łupiny babki jajowatej, orzechy laskowe, budyń bezglutenowy, olej kokosowy, erytrytol, agar",
     "prices": {},
-    "source": "fitcake.pl network data (17.12.2026) - to be confirmed by Fit Cake London"
+    "source": "Photos: Fit Cake London (Google Drive, 22.12.2026). Nutrition/allergens: fitcake.pl network data, confirmed by Paweł 22.12.2026"
   },
   {
     "id": "P012",
@@ -343,7 +370,7 @@
       "no-added-sugar"
     ],
     "allergens": [],
-    "image": "mango-lassi-cake",
+    "image": "mango-lassi",
     "image_sizes": [
       480,
       960
@@ -351,7 +378,7 @@
     "ingredients_en": "Mango, coconut milk, buckwheat flour, cornflour, rapeseed oil, coconut-rice milk, salt, erythritol, agar",
     "ingredients_pl": "Mango, mleczko kokosowe, mąka gryczana, skrobia kukurydziana, olej rzepakowy, mleko kokosowo-ryżowe, sól, erytrytol, agar",
     "prices": {},
-    "source": "fitcake.pl network data (17.12.2026) - to be confirmed by Fit Cake London"
+    "source": "Photos: Fit Cake London (Google Drive, 22.12.2026). Nutrition/allergens: fitcake.pl network data, confirmed by Paweł 22.12.2026"
   },
   {
     "id": "P013",
@@ -375,12 +402,15 @@
       "Nuts",
       "Peanuts"
     ],
-    "image": "",
-    "image_sizes": [],
+    "image": "white-ljon",
+    "image_sizes": [
+      480,
+      960
+    ],
     "ingredients_en": "Coconut milk, water, sweetener: erythritol, cookie mix (almond flour, erythritol, coconut flour, inulin, cinnamon, salt), peanut paste, coconut drink, coconut oil, gluten-free custard, rapeseed oil, peanuts, egg replacer, puffed millet, date syrup, bamboo fibre, oat flour, cornflour, salt, baking powder, cider vinegar, flavouring",
     "ingredients_pl": "Mleczko kokosowe, woda, erytrytol, mieszanka do wypieku ciastek (mąka migdałowa, erytrytol, mąka kokosowa, inulina, cynamon, sól), pasta z orzechów arachidowych, napój kokosowy, olej kokosowy, budyń bezglutenowy, olej rzepakowy, orzechy arachidowe, zastępnik jajka, ekspandowana kasza jaglana, syrop daktylowy, błonnik bambusowy, mąka owsiana, mąka kukurydziana, sól, proszek do pieczenia, ocet jabłkowy, aromat",
     "prices": {},
-    "source": "fitcake.pl network data (17.12.2026) - to be confirmed by Fit Cake London"
+    "source": "Photos: Fit Cake London (Google Drive, 22.12.2026). Nutrition/allergens: fitcake.pl network data, confirmed by Paweł 22.12.2026"
   },
   {
     "id": "P014",
@@ -412,7 +442,7 @@
     "ingredients_en": "Coconut cream 24.5%, water, blueberries, sweetener: erythritol, buckwheat flour, peanut cream (roasted peanuts, erythritol, shea oil, cocoa, soya lecithin), rapeseed oil, coconut milk, cocoa, dark chocolate (soya lecithin), coconut drink, egg replacer, baking powder, psyllium husk, konjac flour, agar, salt",
     "ingredients_pl": "Krem kokosowy 24,5%, woda, jagody, erytrytol, mąka gryczana, krem orzechowy (orzechy arachidowe prażone, erytrytol, olej shea, kakao, lecytyna sojowa), olej rzepakowy, mleczko kokosowe, kakao, gorzka czekolada (lecytyna sojowa), napój kokosowy, zastępnik jaja, proszek do pieczenia, babka jajowata, mąka konjac, agar, sól",
     "prices": {},
-    "source": "fitcake.pl network data (17.12.2026) - to be confirmed by Fit Cake London"
+    "source": "Photos: Fit Cake London (Google Drive, 22.12.2026). Nutrition/allergens: fitcake.pl network data, confirmed by Paweł 22.12.2026"
   },
   {
     "id": "P015",
@@ -434,7 +464,7 @@
     "allergens": [
       "Eggs"
     ],
-    "image": "tiramisu",
+    "image": "tiramisu-traybake",
     "image_sizes": [
       480,
       960
@@ -442,7 +472,7 @@
     "ingredients_en": "Eggs, coconut milk, buckwheat flour, espresso, cocoa, erythritol",
     "ingredients_pl": "Jaja, mleczko kokosowe, mąka gryczana, espresso, kakao, erytrytol",
     "prices": {},
-    "source": "fitcake.pl network data (17.12.2026) - to be confirmed by Fit Cake London"
+    "source": "Photos: Fit Cake London (Google Drive, 22.12.2026). Nutrition/allergens: fitcake.pl network data, confirmed by Paweł 22.12.2026"
   },
   {
     "id": "P016",
@@ -464,7 +494,7 @@
       "Milk",
       "Eggs"
     ],
-    "image": "vanilla-cheesecake",
+    "image": "vanilla-cheesecake-traybake",
     "image_sizes": [
       480,
       960
@@ -472,7 +502,7 @@
     "ingredients_en": "Eggs, quark, gluten-free custard, natural skyr, vanilla, fruit, erythritol",
     "ingredients_pl": "Jaja, twaróg, budyń bezglutenowy, skyr naturalny, wanilia, owoce, erytrytol",
     "prices": {},
-    "source": "fitcake.pl network data (17.12.2026) - to be confirmed by Fit Cake London"
+    "source": "Photos: Fit Cake London (Google Drive, 22.12.2026). Nutrition/allergens: fitcake.pl network data, confirmed by Paweł 22.12.2026"
   },
   {
     "id": "P017",
@@ -495,12 +525,15 @@
       "Soya",
       "Eggs"
     ],
-    "image": "",
-    "image_sizes": [],
+    "image": "karpatka",
+    "image_sizes": [
+      480,
+      960
+    ],
     "ingredients_en": "Soya milk, coconut milk, gluten-free custard, rice flour, cornflour, potato starch, coconut flour, eggs, coconut oil, salt, erythritol",
     "ingredients_pl": "Mleko sojowe, mleczko kokosowe, budyń bezglutenowy, mąka ryżowa, mąka kukurydziana, mąka ziemniaczana, mąka kokosowa, jaja, olej kokosowy, sól, erytrytol",
     "prices": {},
-    "source": "fitcake.pl network data (17.12.2026) - to be confirmed by Fit Cake London"
+    "source": "Photos: Fit Cake London (Google Drive, 22.12.2026). Nutrition/allergens: fitcake.pl network data, confirmed by Paweł 22.12.2026"
   },
   {
     "id": "P018",
@@ -524,11 +557,14 @@
       "Milk",
       "Eggs"
     ],
-    "image": "",
-    "image_sizes": [],
+    "image": "raspberry-cloud-keto",
+    "image_sizes": [
+      480,
+      960
+    ],
     "ingredients_en": "Almonds, coconut flour, cream 30%, mascarpone, raspberries, eggs, butter 80%, gelatine, inulin, Ceylon cinnamon, salt, sweetener: erythritol",
     "ingredients_pl": "Migdały, mąka kokosowa, śmietanka 30%, mascarpone, maliny, jajka, masło 80%, żelatyna, inulina, cynamon cejloński, sól, erytrytol",
     "prices": {},
-    "source": "fitcake.pl network data (17.12.2026) - to be confirmed by Fit Cake London"
+    "source": "Photos: Fit Cake London (Google Drive, 22.12.2026). Nutrition/allergens: fitcake.pl network data, confirmed by Paweł 22.12.2026"
   }
 ]
